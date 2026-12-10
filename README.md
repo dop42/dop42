@@ -4,4 +4,4 @@ At 42 I wrote [minitalk](https://github.com/dop42/minitalk) so two processes cou
 
 My [C library](https://github.com/dop42/libft) started with string functions and somehow ended up with an arena allocator. Then came [minishell](https://github.com/dop42/minishell). If you ever want to develop strong opinions about quotation marks, write a shell with a friend.
 
-I also built [OPX//77](https://github.com/opx77-framework), the Lua framework that powers OPEN//77 and helps people build their own Cyberpunk 2077 roleplay servers.
+I'm usually working on a bunch of projects at once. I'd give you the exact number, but counting them sounds like another project.
