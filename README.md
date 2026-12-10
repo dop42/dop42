@@ -18,6 +18,7 @@
 ### About
 
 Student at [42 Paris](https://42.fr), working through the Common Core in C and C++.
+
 Creator of [**Opx**](https://github.com/opx77-framework), a Lua framework for Cyberpunk 2077 roleplay servers, powering **OPEN//77**.
 
 ### 42 Projects
