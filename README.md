@@ -18,9 +18,7 @@
 ### About
 
 Student at [42 Paris](https://42.fr), working through the Common Core in C and C++.
-
-Creator of [**OPX//77**](https://github.com/opx77-framework), a Lua framework for
-Cyberpunk 2077 roleplay servers, powering **OPEN//77**.
+Creator of [**Opx**](https://github.com/opx77-framework), a Lua framework for Cyberpunk 2077 roleplay servers, powering **OPEN//77**.
 
 ### 42 Projects
 
@@ -29,11 +27,3 @@ Cyberpunk 2077 roleplay servers, powering **OPEN//77**.
 | [**libft**](https://github.com/dop42/libft) | My own C library — strings, memory, lists, printf, arena allocator. Rewritten as I go. |
 | [**minitalk**](https://github.com/dop42/minitalk) | Client/server messaging over UNIX signals, using only `SIGUSR1` and `SIGUSR2`. |
 | [**minishell**](https://github.com/dop42/minishell) | A Unix shell in C: pipes, redirections, heredocs, quotes, expansions and built-ins. |
-
-### OPX//77
-
-A Lua framework built to give developers the tools and flexibility to create
-roleplay experiences on Cyberpunk 2077.
-
-- [Framework](https://github.com/opx77-framework)
-- [Documentation](https://github.com/opx77-framework/opx77_doc)
