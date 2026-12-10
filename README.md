@@ -1,30 +1,13 @@
-<h1 align="center">Luís MOUTA</h1>
+# Salut, I'm Luís MOUTA 👋
 
-<p align="center">
-  <i>sudo make me a sandwich</i>
-</p>
+I go by **dop42**. I study C and C++ at [42 Paris](https://42.fr). My bio says `sudo make me a sandwich`. So far I've written a shell that can take the order. Lunch is still pending.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
-</p>
+### Why does it take two processes to say hello?
 
----
+It was the assignment. In [minitalk](https://github.com/dop42/minitalk), one process sends a message to another using just `SIGUSR1` and `SIGUSR2`. Eight signals per letter. You start to appreciate people who just text “ok”.
 
-### About
+I also keep a [C library](https://github.com/dop42/libft) that started with string functions and somehow ended up with an arena allocator. Then came [minishell](https://github.com/dop42/minishell). If you ever want to develop strong opinions about quotation marks, write a shell with a friend.
 
-Student at [42 Paris](https://42.fr), working through the Common Core in C and C++.
+### Who put me in charge of Night City?
 
-Creator of [**Opx**](https://github.com/opx77-framework), a Lua framework for Cyberpunk 2077 roleplay servers, powering **OPEN//77**.
-
-### 42 Projects
-
-| Project | What it is |
-| --- | --- |
-| [**libft**](https://github.com/dop42/libft) | My own C library — strings, memory, lists, printf, arena allocator. Rewritten as I go. |
-| [**minitalk**](https://github.com/dop42/minitalk) | Client/server messaging over UNIX signals, using only `SIGUSR1` and `SIGUSR2`. |
-| [**minishell**](https://github.com/dop42/minishell) | A Unix shell in C: pipes, redirections, heredocs, quotes, expansions and built-ins. |
+I did. I built [OPX//77](https://github.com/opx77-framework), the Lua framework for Cyberpunk 2077 roleplay servers that powers OPEN//77. One of its jobs is [Trauma Team](https://github.com/opx77-framework/opx_traumateam). It has dispatch, uniforms and three tiers of medical coverage. Somewhere between `ft_strlen` and here, I became an insurance developer for fictional people.
